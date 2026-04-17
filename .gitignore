@@ -1,0 +1,23 @@
+# Xcode
+.DS_Store
+*.xcuserstate
+xcuserdata/
+*.xcworkspace/xcuserdata/
+DerivedData/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# App bundle (généré par build-app.sh)
+*.app
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
